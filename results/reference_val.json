@@ -1,0 +1,7 @@
+{
+ "daily/census": "chronos-3-base",
+ "daily/total_hrs": "chronos-3-large",
+ "quarterly/census": "chronos-3-mini-qdaily",
+ "quarterly/hprd": "chronos-3-best-by-horizon",
+ "quarterly/ctr_share": "chronos-3-mini-qdaily"
+}

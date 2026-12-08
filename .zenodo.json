@@ -1,0 +1,21 @@
+{
+  "title": "CareAhead: Forecasting Occupancy and Staffing for 15,000 US Nursing Homes from Public Payroll Data",
+  "upload_type": "software",
+  "description": "Code, paper, scores and prospective forecasts for CareAhead, an open benchmark on CMS Payroll Based Journal nursing-home staffing data, with a comparison against Chronos-3. Two prospective forecast sets for 2026Q3 to 2027Q2 were frozen on 8 Dec 2026, before CMS published those quarters; sha256 of the first set's SHA256SUMS: 18fb9c9aa8e87c024aa58c72e588e9b2a91d2abacbaf3941d1e746bc5e80bacc.",
+  "creators": [
+    {
+      "name": "Palanisamy, Sathish Kumar",
+      "affiliation": "MindGryd Software Private Limited"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "forecasting",
+    "benchmark",
+    "nursing homes",
+    "staffing",
+    "Payroll Based Journal",
+    "Chronos-3"
+  ],
+  "version": "1.0.0"
+}

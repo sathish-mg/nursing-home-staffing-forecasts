@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these forecasts, please cite them as below."
+title: "US nursing-home staffing forecasts, July 2026 to June 2027 (frozen before the data)"
+type: dataset
+authors:
+  - family-names: "Palanisamy"
+    given-names: "Sathish Kumar"
+    affiliation: "MindGryd Software Private Limited"
+date-released: "2026-12-08"
+version: "2026Q3-frozen"
+license: CC-BY-4.0
+abstract: >-
+  Quantile forecasts of average daily residents, nurse hours per resident day and contract share of nurse hours for
+  14,387 US nursing homes, for 2026Q3 to 2027Q2, made from CMS Payroll Based Journal data to 30 June 2026 and frozen
+  on 8 December 2026 (sha256 of SHA256SUMS 18fb9c9aa8e87c024aa58c72e588e9b2a91d2abacbaf3941d1e746bc5e80bacc).
+keywords: [forecasting, nursing homes, staffing, Chronos-3, prospective evaluation]

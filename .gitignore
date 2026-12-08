@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/*
+!data/raw/
+data/raw/*
+!data/raw/manifest.tsv
+results/forecasts/

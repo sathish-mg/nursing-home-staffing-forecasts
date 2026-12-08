@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code or forecasts, please cite the paper."
+title: "CareAhead: Forecasting Occupancy and Staffing for 15,000 US Nursing Homes from Public Payroll Data"
+type: software
+authors:
+  - family-names: "Palanisamy"
+    given-names: "Sathish Kumar"
+    affiliation: "MindGryd Software Private Limited"
+    email: "sathish@mindgryd.com"
+date-released: "2026-12-08"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/sathish-mg/nursing-home-staffing-forecasts"
+keywords: [forecasting, benchmark, nursing homes, staffing, Payroll Based Journal, Chronos-3, time series foundation models, prospective evaluation]

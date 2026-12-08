@@ -1,0 +1,20 @@
+{
+ "census": {
+  "1": "chronos-3-mini-qdaily",
+  "2": "chronos-3-mini-qdaily",
+  "3": "chronos-3-mini-qdaily",
+  "4": "chronos-3-mini-qdaily"
+ },
+ "hprd": {
+  "1": "chronos-3-mini-qdaily",
+  "2": "chronos-3-tiny-qdaily",
+  "3": "chronos-3-tiny-qdaily",
+  "4": "chronos-3-tiny-qdaily"
+ },
+ "ctr_share": {
+  "1": "chronos-3-mini-qdaily",
+  "2": "chronos-3-mini-qdaily",
+  "3": "chronos-3-mini-qdaily",
+  "4": "chronos-3-mini-qdaily"
+ }
+}
