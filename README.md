@@ -1,5 +1,7 @@
 # CareAhead: forecasting occupancy and staffing for 15,000 US nursing homes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24995517.svg)](https://doi.org/10.5281/zenodo.24995517)
+
 An open benchmark built on nine and a half years of public CMS Payroll Based Journal data (2017Q1 to 2026Q2, 16,173
 nursing homes, 50.5 million facility-days), a comparison against Amazon's Chronos-3 and other pretrained forecasters, a
 pooled model that beats Chronos-3 at quarter horizons, and prospective forecasts for July 2026 to June 2027 fixed before

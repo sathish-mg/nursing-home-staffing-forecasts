@@ -1,5 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this benchmark, code or forecasts, please cite the paper."
+doi: "10.5281/zenodo.24995517"
 title: "CareAhead: Forecasting Occupancy and Staffing for 15,000 US Nursing Homes from Public Payroll Data"
 type: software
 authors:
